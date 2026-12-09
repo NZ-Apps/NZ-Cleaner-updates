@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/NZ-Apps/NZ-Cleaner-updates/main/latest.schema.json",
+  "title": "NZ-Cleaner update manifest",
+  "description": "Manifesto consumido pelo atualizador do NZ-Cleaner. Gerado exclusivamente a partir da branch main do repositorio privado NZ-Apps/NZ-Cleaner.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "channel",
+    "version",
+    "publishedAt",
+    "installerUrl",
+    "sha256",
+    "sizeBytes",
+    "minOs"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "channel": {
+      "const": "main"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?$",
+      "description": "Versao SemVer 2.0, sem build metadata."
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "installerUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "HTTPS obrigatorio; host deve estar na allowlist do app."
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "SHA-256 do instalador, hex minusculo."
+    },
+    "sizeBytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 209715200,
+      "description": "Tamanho exato do instalador em bytes (limite de 200 MB)."
+    },
+    "minOs": {
+      "type": "string",
+      "pattern": "^10\\.0\\.[0-9]{5}$",
+      "description": "Build minimo do Windows 10/11, ex.: 10.0.19045."
+    },
+    "releaseNotesUrl": {
+      "type": ["string", "null"],
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "mandatory": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
