@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "channel": "main",
-  "version": "0.1.5",
-  "publishedAt": "2026-12-10T10:07:45Z",
-  "installerUrl": "https://github.com/NZ-Apps/NZ-Cleaner-updates/releases/download/v0.1.5/NZ-Cleaner-0.1.5-setup.exe",
-  "sha256": "46ba9a4c170ef8f62df12540e009312190cdde305b543375facd7e0380b204cf",
-  "sizeBytes": 67710876,
+  "version": "0.1.6",
+  "publishedAt": "2026-12-11T01:09:29Z",
+  "installerUrl": "https://github.com/NZ-Apps/NZ-Cleaner-updates/releases/download/v0.1.6/NZ-Cleaner-0.1.6-setup.exe",
+  "sha256": "b9f93cd1c7a7b43c2b76cbcef2ffba961aae1340d40ad6d1700495ef7528cbfb",
+  "sizeBytes": 67503446,
   "minOs": "10.0.19045",
-  "releaseNotesUrl": "https://github.com/NZ-Apps/NZ-Cleaner-updates/releases/tag/v0.1.5",
+  "releaseNotesUrl": "https://github.com/NZ-Apps/NZ-Cleaner-updates/releases/tag/v0.1.6",
   "mandatory": false
 }
